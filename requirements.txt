@@ -1,0 +1,10 @@
+pymupdf
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+sentence-transformers
+streamlit
+groq
+python-dotenv
+pillow
